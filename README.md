@@ -1,0 +1,1 @@
+# everydayrich-pins
